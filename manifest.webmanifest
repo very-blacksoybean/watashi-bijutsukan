@@ -1,0 +1,15 @@
+{
+  "name": "わたし美術館",
+  "short_name": "わたし美術館",
+  "description": "自分の写真を飾る、わたしだけの3D美術館",
+  "lang": "ja",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#f7f2ea",
+  "theme_color": "#f7f2ea",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
